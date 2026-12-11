@@ -13,7 +13,7 @@ resource "helm_release" "argocd" {
   timeout = 600
 }
 
-resource "helm_release" "argocd_apps" {           # Argo CD가 관리하는 어플리케이션 객체를 생성한다 (root).
+resource "helm_release" "argocd_apps" { # Argo CD가 관리하는 어플리케이션 객체를 생성한다 (root).
   name      = local.argocd.apps.name
   namespace = local.argocd.namespace
 
