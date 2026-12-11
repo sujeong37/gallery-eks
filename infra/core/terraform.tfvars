@@ -5,5 +5,5 @@ infra_eks_version = "1.36"
 # infra_eks_access_admin_principals = ["user/{IAM_USER_NAME}"]
 infra_eks_access_admin_principals = [
     "user/kdt4",
-    "role/tf-core-gallery-iamrole-github-actions" # CI: infra/bootstrap-argocd가 클러스터에 Argo CD를 설치한다
+    "role/tf-core-gallery-iamrole-github-actions", # CI: infra/bootstrap-argocd가 클러스터에 Argo CD를 설치한다
 ]
